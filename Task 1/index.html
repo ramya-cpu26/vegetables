@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Picked Vegetables</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <body>
+  <nav class="navbar mb-0 p-0 fixed-top">
+
+    <div class="container-fluid ps-5" style="background-color: #575857; height:80px; ">
+
+      <span class="navbar-brand mb-0 fw-bold" style="font-size: 1.8rem; color: white;">Picked</span>
+      <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+          <!-- <img src="./elegant.png" alt="" class="banner-img"> -->
+          <button class="btn  me-md-2 border border-secondary special-btn pt-0" type="button" style="color:white; ">
+          <img src="https://www.elegantthemes.com/affiliates/media/banners/234x60.gif" alt="" class="banner-img">
+          </button>
+        <button class="btn border border-secondary p-2" type="button" style="color:white;">Ad Space</button>
+        <button class="btn  me-md-2 border border-secondary fw-bold p-2" type="button" style="color:white;">Go Back To
+          Download</button>
+        <button class="btn border border-secondary fw-bold mx-auto p-2" type="button" style="  color:white;  ">Remove
+          iframe</button>
+      </div>
+    </div>
+  </nav>
+  <div class="below-box mb-0"></div>
+
+
+
+
+  <!-- second navigation bar -->
+  <nav class="navbar bg-body-tertiary second-navbar">
+    <div class="container-fluid ps-5"> <!-- padding start(ps) -->
+      <a class="navbar-brand" href="#">
+        <img src="./asserts/logo.png" alt="Bootstrap" width="140" height="50">
+      </a>
+      <ul class="nav justify-content-end custom-margin">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">HOME</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">SHOP</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">VEGETABLES</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">ABOUT</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">CONTACT US</a>
+        </li>
+      </ul>
+
+      <i class="fa-solid fa-magnifying-glass fa-lg me-4"></i>
+    </div>
+  </nav>
+  <!-- navbar closed -->
+
+  <section class="py-5">
+    <div class="container">
+      <div id="vegCarousel" class="carousel slide" data-bs-ride="carousel">
+
+
+        <div class="carousel-inner">
+          <!-- SLIDE 1 -->
+          <div class="carousel-item active">
+            <div class="row align-items-center">
+              <div class="col-md-6">
+                <img src="./asserts/img.veg.png" class="d-block veg-img">
+              </div>
+
+              <div class="col-md-6 ps-md-5 mt-4 mt-md-0">
+                <h1 class="display-4 fw-bold hero-title1">
+                  Vegetables<br> <span class="text-warning">Shop</span>
+                </h1>
+
+                <p class="lead">
+                  It is a long established fact that a reader will be<br> distracted by the readable content of a page
+                  when <br>looking at its layout. The point of using Lorem
+                </p>
+
+
+                <button class="btn btn-warning btn-lg me-3">Buy Now</button>
+                <button class="btn btn-dark btn-lg">Read More</button>
+              </div>
+
+            </div>
+          </div>
+
+
+          <!-- SLIDE 2 -->
+          <div class="carousel-item">
+            <div class="row align-items-center">
+
+              <div class="col-md-6">
+                <img src="./asserts/img.veg.png" class="d-block veg-img">
+              </div>
+
+              <div class="col-md-6 ps-md-5 mt-4 mt-md-0">
+                <h1 class="display-4 fw-bold hero-title1">
+                  Vegetables<br> <span class="text-warning">Shop</span>
+                </h1>
+
+                <p class="lead">
+                  It is a long established fact that a reader will be<br> distracted by the readable content of a page
+                  when <br>looking at its layout. The point of using Lorem
+                </p>
+
+                <button class="btn btn-warning btn-lg me-3">Buy Now</button>
+                <button class="btn btn-dark btn-lg">Read More</button>
+              </div>
+
+            </div>
+          </div>
+
+
+
+          <!-- SLIDE 3 -->
+          <div class="carousel-item ">
+            <div class="row align-items-center">
+
+              <div class="col-md-6">
+                <img src="./asserts/img.veg.png" class="d-block veg-img">
+              </div>
+
+              <div class="col-md-6 ps-md-5 mt-4 mt-md-0">
+                <h1 class="display-4 fw-bold hero-title1">
+                  Vegetables<br> <span class="text-warning">Shop</span>
+                </h1>
+
+                <p class="lead">
+                  It is a long established fact that a reader will be<br> distracted by the readable content of a page
+                  when <br>looking at its layout. The point of using Lorem
+                </p>
+
+
+                <button class="btn btn-warning btn-lg me-3">Buy Now</button>
+                <button class="btn btn-dark btn-lg">Read More</button>
+              </div>
+
+            </div>
+          </div>
+
+
+        </div>
+        <!-- Round Buttons -->
+        <div class="carousel-bottom-buttons">
+          <button class="custom-btn" type="button" data-bs-target="#vegCarousel" data-bs-slide="prev">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+
+          <button class="custom-btn next-btn" type="button" data-bs-target="#vegCarousel" data-bs-slide="next">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+
+        </div>
+
+
+      </div>
+    </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- three cabbage slide -->
+  <div class="slide2">
+    <img src="./asserts/img-2.png" alt="no img">
+    <h1>About Our Shop</h1>
+    <img src="./asserts/img-3.png" alt="">
+    <p>
+      It is a long established fact that a reader will be<br> distracted by the readable content of a page when
+      <br>looking at its layout. The point of using Lorem
+    </p>
+    <button class="btn btn-dark btn-lg shilpa">Read More</button>
+  </div>
+
+
+  <div class="slide3">
+    <img src="./asserts/img-2.png" alt="no image">
+    <h1>Our Vegetables</h1>
+    <p>Reader will be distracted by the readable content of a</p>
+  </div>
+
+
+  <!-- strating divisin -->
+  <div class=" d-flex justify-content-center gx-4 gy-4 multicard">
+    <div class="card lh-l" style="width: 13rem;">
+      <img src="https://html.design/demo/picked/images/img-4.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <span class="price">
+          <span class="dollar">$</span>
+          <span class="amount">10</span>
+        </span>
+        <h5 class="card-title" m-0>Tomoto</h5>
+        <span class="weight">1 kg</span>
+        <p class="card-text middle_text">adipiscing elit, sed do eiusmod tempor</p>
+        <a href="#" class="btn btn-dark anchor">Buy Now</a>
+      </div>
+    </div>
+
+
+    <!-- image 2 -->
+    <div class="card lh-l" style="width: 13rem; ">
+      <img src="https://html.design/demo/picked/images/img-5.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <span class="price">
+          <span class="dollar">$</span>
+          <span class="amount">10</span>
+        </span>
+        <h5 class="card-title" m-0>Cabage</h5>
+        <span class="weight">1 kg</span>
+        <p class="card-text middle_text">adipiscing elit, sed do eiusmod tempor</p>
+        <a href="#" class="btn btn-dark anchor">Buy Now</a>
+      </div>
+    </div>
+
+
+    <!-- image 3 -->
+    <div class="card lh-l" style="width: 13rem; ">
+      <img src="https://html.design/demo/picked/images/img-6.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <span class="price">
+          <span class="dollar">$</span>
+          <span class="amount">10</span>
+        </span>
+        <h5 class="card-title" m-0>Brinjal</h5>
+        <span class="weight">1 kg</span>
+        <p class="card-text middle_text">adipiscing elit, sed do eiusmod tempor</p>
+        <a href="#" class="btn btn-dark anchor">Buy Now</a>
+      </div>
+    </div>
+
+
+    <!-- image 4 -->
+    <div class="card lh-l" style="width: 13rem; ">
+      <img src="https://html.design/demo/picked/images/img-7.png" class="card-img-top images" alt="...">
+      <div class="card-body">
+        <span class="price">
+          <span class="dollar">$</span>
+          <span class="amount">10</span>
+        </span>
+        <h5 class="card-title" m-0>Lady Finger</h5>
+        <span class="weight">1 kg</span>
+        <p class="card-text middle_text">adipiscing elit, sed do eiusmod tempor</p>
+        <a href="#" class="btn btn-dark anchor">Buy Now</a>
+      </div>
+    </div>
+
+
+    <!-- image 5 -->
+    <div class="card lh-l" style="width: 13rem; ">
+      <img src="https://html.design/demo/picked/images/img-8.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <span class="price">
+          <span class="dollar">$</span>
+          <span class="amount">10</span>
+        </span>
+        <h5 class="card-title" m-0>Bottle Guard</h5>
+        <span class="weight">1 kg</span>
+        <p class="card-text middle_text">adipiscing elit, sed do eiusmod tempor</p>
+        <a href="#" class="btn btn-dark anchor">Buy Now</a>
+      </div>
+    </div>
+  </div>
+
+
+  <div class=" d-flex justify-content-center gx-4 gy-4 multicard">
+    <div class="card lh-l" style="width: 13rem;">
+      <img src="https://html.design/demo/picked/images/img-9.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <span class="price">
+          <span class="dollar">$</span>
+          <span class="amount">10</span>
+        </span>
+        <h5 class="card-title" m-0>Potato</h5>
+        <span class="weight">1 kg</span>
+        <p class="card-text middle_text">adipiscing elit, sed do eiusmod tempor</p>
+        <a href="#" class="btn btn-dark anchor">Buy Now</a>
+      </div>
+    </div>
+
+    <div class="card lh-l" style="width: 13rem;">
+      <img src="https://html.design/demo/picked/images/img-10.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <span class="price">
+          <span class="dollar">$</span>
+          <span class="amount">10</span>
+        </span>
+        <h5 class="card-title" m-0>Capsicum</h5>
+        <span class="weight">1 kg</span>
+        <p class="card-text middle_text">adipiscing elit, sed do eiusmod tempor</p>
+        <a href="#" class="btn btn-dark anchor">Buy Now</a>
+      </div>
+    </div>
+
+
+
+    <div class="card lh-l" style="width: 13rem;">
+      <img src="https://html.design/demo/picked/images/img-11.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <span class="price">
+          <span class="dollar">$</span>
+          <span class="amount">10</span>
+        </span>
+        <h5 class="card-title" m-0>Pumpkin-Patch</h5>
+        <span class="weight">1 kg</span>
+        <p class="card-text middle_text">adipiscing elit, sed do eiusmod tempor</p>
+        <a href="#" class="btn btn-dark anchor">Buy Now</a>
+      </div>
+    </div>
+
+
+    <div class="card lh-l" style="width: 13rem;">
+      <img src="https://html.design/demo/picked/images/img-12.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <span class="price">
+          <span class="dollar">$</span>
+          <span class="amount">10</span>
+        </span>
+        <h5 class="card-title" m-0>Green chilli</h5>
+        <span class="weight">1 kg</span>
+        <p class="card-text middle_text">adipiscing elit, sed do eiusmod tempor</p>
+        <a href="#" class="btn btn-dark anchor">Buy Now</a>
+      </div>
+    </div>
+
+
+
+    <div class="card lh-l" style="width: 13rem;">
+      <img src="https://html.design/demo/picked/images/img-13.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <span class="price">
+          <span class="dollar">$</span>
+          <span class="amount">10</span>
+        </span>
+        <h5 class="card-title" m-0>Kof-Radish</h5>
+        <span class="weight">1 kg</span>
+        <p class="card-text middle_text">adipiscing elit, sed do eiusmod tempor</p>
+        <a href="#" class="btn btn-dark anchor">Buy Now</a>
+      </div>
+    </div>
+
+
+  </div>
+
+  <!-- grid button -->
+  <div class="slide3_button_wrapper">
+    <button type="button" class=" slide3_button">Read More</button>
+  </div>
+
+
+  <!-- lenth image -->
+  <div class="slide4">
+    <img src="https://html.design/demo/picked/images/img-2.png" alt="no img">
+    <h1>Why Choose Us</h1>
+    <img src="https://html.design/demo/picked/images/img-14.png" alt="">
+    <p>
+      consectetur adipiscing elit, sed do eiusmod tempor incididunt ut<br> labore et dolore magna aliqua. Ut enim ad
+      minim veniam, <br>quis nostrud exercitation
+    </p>
+    <button class="btn btn-dark btn-lg">Read More</button>
+  </div>
+
+
+
+
+  <section class="py-5">
+    <div class="container">
+      <div id="vegCarousel2" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="slide6">
+          <img src="https://html.design/demo/picked/images/img-2.png" alt="no image">
+          <h1>Testimonial</h1>
+        </div>
+        <div class="tamata1">
+        <img src="https://html.design/demo/picked/images/img-4.png" alt="">
+        </div>
+
+        <div class="tamata2">
+        <img src="https://html.design/demo/picked/images/img-4.png" alt="">
+        </div>
+
+        <div class="carousel-inner">
+
+          <!-- SLIDE 1 -->
+          <div class="carousel-item active">
+            <div class="row align-items-center">
+
+              <div class="col-md-6 text-center">
+                <img src="https://html.design/demo/picked/images/client-img.png" class="d-block human">
+              </div>
+
+
+              <div class="col-md-6  d-flex flex-column   right-text-shift">
+                <h1 class="display-4 fw-bold  mb-2 hero-title">Magna</h1>
+                <p class="Consectetur">Consectetur adipiscing</p>
+              </div>
+            </div>
+            <div class="text-center1 mt-4">
+                <p class="lead">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit,<br>
+                  sed do eiusmod tempor incididunt ut labore et dolore<br>
+                  magna aliqua. Ut enim ad minim veniam, quis<br>
+                  nostrudLorem ipsum
+            </div>
+          </div>
+          
+
+
+          <!-- SLIDE 2 -->
+          <div class="carousel-item">
+            <div class="row align-items-center">
+
+              <div class="col-md-6 text-center">
+                <img src="https://html.design/demo/picked/images/client-img.png" class="d-block human">
+              </div>
+
+              <div class="col-md-6 d-flex flex-column  right-text-shift">
+                <h1 class="display-4 fw-bold mb-2 hero-title">Magna</h1>
+                <p class="Consectetur">Consectetur adipiscing</p>
+                </div>
+              </div>
+
+              <div class="text-center1 mt-4">
+                <p class="lead">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit,<br>
+                  sed do eiusmod tempor incididunt ut labore et dolore<br>
+                  magna aliqua. Ut enim ad minim veniam, quis<br>
+                  nostrudLorem ipsum
+                </p>
+              </div>
+
+            </div>
+          
+
+
+
+          <!-- SLIDE 3 -->
+          <div class="carousel-item ">
+            <div class="row align-items-center">
+
+              <div class="col-md-6 text-center">
+                <img src="https://html.design/demo/picked/images/client-img.png" class="d-block human">
+              </div>
+
+             <div class="col-md-6 d-flex flex-column  right-text-shift">
+                <h1 class="display-4 fw-bold hero-title mb-2">Magna</h1>
+                <p class="Consectetur">Consectetur adipiscing</p>
+              </div>
+            </div>
+              <div class="text-center1 mt-4">
+                <p class="lead">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit,<br>
+                  sed do eiusmod tempor incididunt ut labore et dolore<br>
+                  magna aliqua. Ut enim ad minim veniam, quis<br>
+                  nostrudLorem ipsum
+                </p>
+              </div>
+              </div>
+
+           
+
+
+        </div>
+        <!-- Round Buttons -->
+        <div class="carousel-bottom-buttons1">
+          <button class="custom-btn1 firstbutton" type="button" data-bs-target="#vegCarousel2" data-bs-slide="prev">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+
+          <button class="custom-btn1 next-btn" type="button" data-bs-target="#vegCarousel2" data-bs-slide="next">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+
+        </div>
+        </div>
+</div>
+</section>
+
+<div class="slide7">
+    <img src="https://html.design/demo/picked/images/img-2.png" alt="no image">
+    <h1>Contact Us</h1>
+</div>
+
+<div class="container mt-5 mb-5">
+  <div class="row">
+  
+
+    <!-- LEFT SIDE: Registration Form -->
+     <div class="col-md-6 d-flex justify-content-start">
+     <div class="p-4 shadow rounded" style="width: 100%; background: #f8f9fa;">
+      <div class="registration">
+      <form>
+      <div class="mb-5">
+      <input type="text" class="form-control" placeholder="Enter your name">
+      </div>
+
+  <div class="mb-5">
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Email">
+  </div>
+
+  <div class="mb-5">
+    <input type="tel" class="form-control" placeholder="Enter phone number">
+  </div>
+
+  <div class="mb-3">
+    <textarea class="form-control" rows="4" placeholder="Enter your message" ></textarea>
+  </div>
+
+  <div class="text-center ">
+  <button type="submit" class="btn btn-dark send_button px-5">Send</button>
+  </div>
+
+  </form>
+</div>
+</div>
+</div>
+
+<!-- RIGHT SIDE: Google Map -->
+<div class="col-md-6 google">
+<iframe
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019570919512!2d-122.41941568468139!3d37.77492977975917!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c5f9aa3ef%3A0x97e5b5a6c55e03e1!2sSan%20Francisco!5e0!3m2!1sen!2sin!4v1600000000000!5m2!1sen!2sin"
+  width="98%"
+  height="555"
+  style="border:0;"
+  allowfullscreen=""
+  loading="lazy">
+</iframe>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+<div class="container8">
+  <div class="address">
+    <h1><strong>Address</strong></h1>
+    <div class="space1">
+      <div>
+        <i class="fa-solid fa-location-dot"></i>
+        <span>No.123 Chalingt Gates,</span>
+      </div>
+      <div>
+        <i class="fa-solid fa-phone"></i>
+        <span>( +01 9876543210 )</span>
+      </div>
+      <div>
+        <i class="fa-regular fa-envelope"></i>
+        <span>Locations</span>
+      </div>
+    </div>
+
+  </div>
+  <div class="social-link">
+    <h1><strong>Social link</strong></h1>
+    <div class="space1">
+      <div>
+        <i class="fa-brands fa-facebook"></i>
+        <span>Facebook</span>
+      </div>
+      <div>
+        <i class="fa-brands fa-square-twitter"></i>
+        <span>Twitter</span>
+      </div>
+      <div>
+        <i class="fa-brands fa-instagram"></i>
+        <span>Instagram</span>
+      </div>
+      <div>
+        <i class="fa-brands fa-linkedin"></i>
+        <span>Linkedin</span>
+      </div>
+    </div>
+  </div>
+  <div class="newsletter">
+    <h1><strong>Newsletter</strong></h1>
+    <input type="email" class="last_email" placeholder="Enter Your Email">
+    <button type="button" class="btn btn-warning subscribe-btn">Subscribe</button>
+
+
+  </div>
+    
+  </div>
+
+<div class="last_slide"><span>Copyright 2023 All Right Reserved </span>
+  <span class="yellow_hv">Free html Templates</span></div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+          crossorigin="anonymous"></script>
+</body>
+
+</html>
+
+  
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
